@@ -121,10 +121,10 @@ export default function Home() {
           </p>
           <div className="mt-5 flex flex-wrap gap-3 text-sm">
             <a
-              href="mailto:asbasb989@gmail.com"
+              href="mailto:as.bashlakova@gmail.com"
               className="rounded-full border border-rose-300 px-5 py-2.5 font-semibold text-rose-500 transition hover:bg-rose-50 dark:border-rose-400/40 dark:text-rose-300 dark:hover:bg-rose-500/10"
             >
-              asbasb989@gmail.com
+              as.bashlakova@gmail.com
             </a>
             <a
               href="https://www.linkedin.com/in/anna-bashlakova-1292ba39a"
