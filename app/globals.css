@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+  --font-serif: "Times New Roman", Times, Georgia, serif;
+  --accent: #ec4899; /* pink-500 */
+  --accent-2: #6366f1; /* indigo-500 */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-serif);
+  @apply bg-white text-neutral-900 antialiased dark:bg-neutral-950 dark:text-neutral-100;
+}
+
+code, pre, kbd, samp, .font-mono {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Subtle page-level ambient gradient wash */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  background:
+    radial-gradient(60rem 40rem at 85% -10%, rgba(236, 72, 153, 0.10), transparent 60%),
+    radial-gradient(50rem 35rem at -10% 10%, rgba(99, 102, 241, 0.10), transparent 60%);
+}
+
+.dark body::before {
+  background:
+    radial-gradient(60rem 40rem at 85% -10%, rgba(236, 72, 153, 0.16), transparent 60%),
+    radial-gradient(50rem 35rem at -10% 10%, rgba(99, 102, 241, 0.18), transparent 60%);
+}
